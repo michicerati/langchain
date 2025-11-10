@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>766</width>
+    <height>551</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* --- Variables de Color (Conceptual) --- */
+/* Base: #2B2B2B (Grafito oscuro) */
+/* Superficie: #3C3C3C (Gris oscuro para menús) */
+/* Acento: #7E57C2 (Un índigo/violeta ligeramente más claro para mejor visibilidad) */
+/* Texto Principal: #ECECEC (Casi blanco) */
+/* Texto Secundario: #9E9E9E (Gris medio) */
+
+/* --- QMenuBar y QStatusBar --- */
+QMenuBar, QStatusBar {
+    background-color: #2B2B2B; /* Fondo principal oscuro */
+    color: #9E9E9E;           /* Texto secundario */
+    border: none;              /* Sin bordes */
+}
+
+QStatusBar {
+    border-top: 1px solid #4A4A4A; /* Borde superior sutil */
+    padding: 4px;
+}
+
+QStatusBar QLabel {
+    color: #9E9E9E;
+    padding: 0 8px;
+}
+
+/* --- QMenuBar --- */
+QMenuBar::item {
+    background-color: transparent;
+    color: #ECECEC;           /* Texto principal claro */
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin: 2px 0px;
+}
+
+QMenuBar::item:selected { /* Cuando el menú está abierto */
+    background-color: #4A4A4A; /* Un gris más claro para indicar apertura */
+    color: #FFFFFF;
+}
+
+QMenuBar::item:pressed { /* Al hacer clic */
+    background-color: #7E57C2; /* Acento vibrante */
+    color: #FFFFFF;
+}
+
+/* --- QMenu --- */
+QMenu {
+    background-color: #3C3C3C; /* Fondo del menú (ligeramente más claro que la barra) */
+    color: #ECECEC;
+    border: 1px solid #555555; /* Borde sutil */
+    border-radius: 6px;
+    padding: 6px;
+}
+
+QMenu::item {
+    padding: 8px 30px 8px 28px;
+    background-color: transparent;
+    border-radius: 4px;
+    margin: 2px 4px;
+    color: #ECECEC;
+}
+
+QMenu::item:selected { /* Al pasar el mouse (hover) */
+    background-color: #7E57C2; /* Acento vibrante */
+    color: #FFFFFF;
+}
+
+QMenu::item:disabled {
+    color: #757575; /* Gris oscuro para deshabilitados */
+    background-color: transparent;
+}
+
+QMenu::separator {
+    height: 1px;
+    background-color: #4A4A4A; /* Separador sutil */
+    margin: 6px 4px;
+}
+
+QMenu::indicator { /* Para QActions &quot;checkables&quot; */
+    width: 14px;
+    height: 14px;
+    padding-left: 6px;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>766</width>
+     <height>36</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuModelos">
+    <property name="title">
+     <string>Modelos</string>
+    </property>
+    <addaction name="actionBasicos"/>
+    <addaction name="actionLanChanin"/>
+    <addaction name="separator"/>
+    <addaction name="actionSalir"/>
+   </widget>
+   <addaction name="menuModelos"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionBasicos">
+   <property name="text">
+    <string>Basícos</string>
+   </property>
+  </action>
+  <action name="actionLanChanin">
+   <property name="text">
+    <string>LanChanin</string>
+   </property>
+  </action>
+  <action name="actionSalir">
+   <property name="text">
+    <string>Salir</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
